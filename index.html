@@ -69,7 +69,8 @@
     <li>The camera is used <strong>only while you play</strong>. The app does not take photos, record video or save the camera picture, and never sends it to the developer.</li>
     <li>Your best score and album are stored <strong>on your device</strong>.</li>
     <li>The app runs on <a href="https://play.google.com/store/apps/details?id=com.google.ar.core" target="_blank" rel="noopener">Google Play Services for AR</a> (ARCore), provided by Google, which may collect usage data under the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</li>
-    <li>There are <strong>no advertising, analytics, crash-reporting or social SDKs</strong> added by the developer.</li>
+    <li>The app contains <strong>advertising</strong> through Google AdMob: one banner at the bottom of the menu screens, never during the game.</li>
+    <li>There are <strong>no analytics, crash-reporting or social SDKs</strong> added by the developer.</li>
   </ul>
 </section>
 
@@ -77,7 +78,18 @@
   <h2>2. Data we collect</h2>
 <p>The developer (<strong>TeamCoolApps</strong>) <strong>collects nothing</strong> through this app. It never receives your camera picture, your score or anything about your room, and it has no server of its own.</p>
   <p>The only information that can reach the developer is an email you decide to send us: we then see your email address and what you wrote. We use it only to answer you.</p>
-  <p>Google may collect data through Google Play Services for AR, as described in section 5. The developer has no access to it.</p>
+  <p>The <strong>Google AdMob SDK</strong> in the app may collect the following to show and measure ads:</p>
+  <table>
+    <thead><tr><th>Data</th><th>Purpose</th><th>Collected by</th></tr></thead>
+    <tbody>
+      <tr><td>Advertising ID and similar device identifiers</td><td>Serve personalised or non-personalised ads</td><td>Google AdMob</td></tr>
+      <tr><td>Device and app information, ad interactions, diagnostics</td><td>Ad delivery, measurement and fraud prevention</td><td>Google AdMob</td></tr>
+      <tr><td>IP address (approximate location)</td><td>Ad targeting and fraud prevention</td><td>Google AdMob</td></tr>
+    </tbody>
+  </table>
+  <p>This data is handled by Google under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google&rsquo;s Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use its services</a>. The developer has no access to it. You can reset or delete your advertising ID in <em>Android Settings &rarr; Google &rarr; Ads</em> (or <em>Settings &rarr; Privacy &rarr; Ads</em>).</p>
+  <p>Where the law requires consent for ads (for example in the European Economic Area and the United Kingdom), Google&rsquo;s consent form asks for it before any ad is requested. Where that applies, you can change your choice under <em>Support the app &rarr; Ad privacy choices</em>.</p>
+  <p>The app does not pass the camera picture, your score or your album to the advertising SDK. Google may also collect data through Google Play Services for AR, as described in section 5.</p>
 </section>
 
 <section class="card">
@@ -100,7 +112,9 @@
     <tbody>
       <tr><td><code>CAMERA</code></td><td>Show your room on the screen and find the floor, so the animals can walk on it. The game cannot run without it.</td></tr>
       <tr><td><code>VIBRATE</code></td><td>A short vibration when you zap an animal.</td></tr>
-      <tr><td><code>INTERNET</code></td><td>Added by the 3D library the app uses. The app itself makes no network requests; its animals and sounds are included in the app.</td></tr>
+      <tr><td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td><td>Load ads through Google AdMob. The game itself never uses the network; its animals and sounds are included in the app.</td></tr>
+      <tr><td><code>AD_ID</code>, <code>ACCESS_ADSERVICES_*</code></td><td>Let AdMob read the advertising ID and use Android&rsquo;s ad services (added by the AdMob SDK).</td></tr>
+      <tr><td><code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code></td><td>Added by a library the AdMob SDK uses for background work. The app runs no service of its own.</td></tr>
     </tbody>
   </table>
   <p>The app does <strong>not</strong> ask for your location, microphone, contacts, photos or files.</p>
@@ -108,14 +122,15 @@
 
 <section class="card">
   <h2>5. Network activity and third parties</h2>
-<p>The app makes <strong>no network requests of its own</strong> and sends nothing to the developer.</p>
+<p>The app sends nothing to the developer, and the game itself makes <strong>no network requests</strong>.</p>
+  <p><strong>Google AdMob.</strong> AdMob contacts Google&rsquo;s servers to check consent and load a banner on the menu screens, and may collect the data listed in section 2. No ad is shown during the game.</p>
   <p><strong>Google Play Services for AR.</strong> This application runs on <a href="https://play.google.com/store/apps/details?id=com.google.ar.core" target="_blank" rel="noopener">Google Play Services for AR</a> (ARCore), which is provided by Google and governed by the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>. It follows the movement of your device and finds the floor from the camera and motion sensors. Google says it collects certain data to power features in apps that use ARCore, and usage data for its own analytics: see <a href="https://support.google.com/ar?p=how-google-play-services-for-ar-handles-your-data" target="_blank" rel="noopener">How Google Play Services for AR handles your data</a>. This app does not use ARCore&rsquo;s cloud or location features (Cloud Anchors and the Geospatial API), and does not ask for your location.</p>
-  <p><strong>Google Play.</strong> Google Play installs and updates the app and Google Play Services for AR. A rating or review you submit goes to Google and is shown publicly on Google Play.</p>
+  <p><strong>Google Play.</strong> Google Play installs and updates the app and Google Play Services for AR. The app may ask Google Play to show its own rating card; the app does not know whether you rated it. A rating or review you submit goes to Google and is shown publicly on Google Play.</p>
 </section>
 
 <section class="card">
   <h2>6. Children&rsquo;s privacy</h2>
-<p>The app is made for a general audience and is not directed at children under 13. The developer does not knowingly collect personal information from anyone, including children. Data handled by Google Play Services for AR (section 5) is governed by Google&rsquo;s policies.</p>
+<p>The app is made for a general audience and is not directed at children under 13. The developer does not knowingly collect personal information from anyone, including children. Data handled by Google AdMob (section 2) and Google Play Services for AR (section 5) is governed by Google&rsquo;s policies.</p>
   <p>Players look at the screen while they move, so a child should play only with an adult, in a clear space.</p>
 </section>
 
@@ -131,7 +146,7 @@
 
 <section class="card">
   <h2>8. Security</h2>
-<p>Local data is protected by Android&rsquo;s app sandbox: other apps cannot read the app&rsquo;s private storage without root access. If Android&rsquo;s backup service is enabled, the backup copy is handled by Google under Google&rsquo;s own security practices.</p>
+<p>Local data is protected by Android&rsquo;s app sandbox: other apps cannot read the app&rsquo;s private storage without root access. The app&rsquo;s own network traffic is Google AdMob&rsquo;s. If Android&rsquo;s backup service is enabled, the backup copy is handled by Google under Google&rsquo;s own security practices.</p>
 </section>
 
 <section class="card">
